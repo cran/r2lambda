@@ -1,0 +1,40 @@
+Package: r2lambda
+Type: Package
+Title: Deploy 'R' Scripts as AWS Lambda Functions
+Version: 0.3.0
+Authors@R: c(
+    person("Teofil", "Nakov", , "teofiln@gmail.com", role = "aut",
+           comment = c(ORCID = "0009-0000-9589-5748")),
+    person("Novica", "Nakov", , "nnovica@gmail.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0009-0005-7773-7718")),
+    person("Discindo", role = "cph")
+  )
+Description: Build, test and deploy 'R' scripts as Amazon Web Services
+    (AWS) Lambda functions packaged in 'Docker' container images.
+    Images are built and tested locally, pushed to the AWS Elastic
+    Container Registry, and deployed with an execution role; deployed
+    functions can be invoked, scheduled and deleted from 'R'. Wraps
+    functionality from the 'paws' and 'lambdr' packages. See
+    <https://aws.amazon.com/lambda/> for the AWS Lambda service.
+License: GPL (>= 3)
+Depends: R (>= 4.1.0)
+Encoding: UTF-8
+SystemRequirements: Docker with the buildx plugin, curl
+Imports: checkmate, cli (>= 3.4.0), glue, jsonlite, lambdr, logger,
+        paws, rlang, sys, uuid
+Suggests: covr, paws.common, renv, testthat (>= 3.0.0), withr
+Config/testthat/edition: 3
+Config/Needs/website: quarto
+URL: https://discindo.github.io/r2lambda/,
+        https://github.com/discindo/r2lambda
+BugReports: https://github.com/discindo/r2lambda/issues
+Config/roxygen2/version: 8.1.0
+NeedsCompilation: no
+Packaged: 2026-11-27 19:47:26 UTC; novica
+Author: Teofil Nakov [aut] (ORCID: <https://orcid.org/0009-0000-9589-5748>),
+  Novica Nakov [aut, cre] (ORCID:
+    <https://orcid.org/0009-0005-7773-7718>),
+  Discindo [cph]
+Maintainer: Novica Nakov <nnovica@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-22 19:50:02 UTC
